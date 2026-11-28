@@ -1,0 +1,22 @@
+Assignment #2 scope checklist
+
+[Done in this starter project]
+- Project selection: student performance classification
+- Dataset selection: UCI Student Performance dataset identified
+- Streamlit dashboard with pages, inputs, buttons, charts and sample outputs
+- Separate signup and login
+- SQLite database storage and credential validation
+- Salted PBKDF2 password hashing
+- Virtual environment instructions
+- requirements.txt
+- Organized Python files
+- README.md and .gitignore
+- Run command: streamlit run app.py
+
+[Before submission]
+- Run and test the project on your own laptop.
+- Take genuine screenshots of your VS Code terminal and running app.
+- Create a public GitHub repository and upload the project files.
+- Keep users.db and myvenv out of GitHub.
+- Make a PDF containing your actual lab screenshots.
+- Submit the ZIP/RAR, separate screenshots PDF, and public GitHub link.
